@@ -1,0 +1,15 @@
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\bin\Debug\net9.0\CuentasService.Application.deps.json
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\bin\Debug\net9.0\CuentasService.Application.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\bin\Debug\net9.0\CuentasService.Application.pdb
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\bin\Debug\net9.0\CuentasService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\bin\Debug\net9.0\CuentasService.Domain.pdb
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.csproj.AssemblyReference.cache
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.AssemblyInfoInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.AssemblyInfo.cs
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.csproj.CoreCompileInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasS.2537C5EB.Up2Date
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\refint\CuentasService.Application.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\CuentasService.Application.pdb
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Application\obj\Debug\net9.0\ref\CuentasService.Application.dll

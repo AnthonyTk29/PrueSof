@@ -1,0 +1,11 @@
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\bin\Debug\net9.0\CuentasService.Domain.deps.json
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\bin\Debug\net9.0\CuentasService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\bin\Debug\net9.0\CuentasService.Domain.pdb
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\CuentasService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\CuentasService.Domain.AssemblyInfoInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\CuentasService.Domain.AssemblyInfo.cs
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\CuentasService.Domain.csproj.CoreCompileInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\CuentasService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\refint\CuentasService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\CuentasService.Domain.pdb
+C:\Proyectos\pruebasofka\banking-microservices\cuentas-service\src\CuentasService.Domain\obj\Debug\net9.0\ref\CuentasService.Domain.dll

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "FmtjwqH3EUxrLEJ25/FF5DMHg/Sy4/NE8rzHLkEpIb0=",
+  "Source": "CuentasService.Api",
+  "BasePath": "_content/CuentasService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

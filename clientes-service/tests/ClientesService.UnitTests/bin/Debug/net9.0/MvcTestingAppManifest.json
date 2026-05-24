@@ -1,0 +1,6 @@
+{
+  "ClientesService.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\clientes-service\\src\\ClientesService.Api",
+  "ClientesService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\clientes-service\\src\\ClientesService.Application",
+  "ClientesService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\clientes-service\\src\\ClientesService.Domain",
+  "ClientesService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\clientes-service\\src\\ClientesService.Infrastructure"
+}

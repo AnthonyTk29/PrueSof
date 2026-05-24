@@ -1,0 +1,11 @@
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\bin\Debug\net9.0\ClientesService.Domain.deps.json
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\bin\Debug\net9.0\ClientesService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\bin\Debug\net9.0\ClientesService.Domain.pdb
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ClientesService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ClientesService.Domain.AssemblyInfoInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ClientesService.Domain.AssemblyInfo.cs
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ClientesService.Domain.csproj.CoreCompileInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ClientesService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\refint\ClientesService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ClientesService.Domain.pdb
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Domain\obj\Debug\net9.0\ref\ClientesService.Domain.dll

@@ -1,0 +1,311 @@
+{
+  "info": {
+    "name": "Banking Microservices",
+    "_postman_id": "banking-microservices-collection",
+    "description": "Colección de pruebas para los microservicios de banca: clientes-service (8081) y cuentas-service (8082).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "clientesUrl", "value": "http://localhost:8081" },
+    { "key": "cuentasUrl",  "value": "http://localhost:8082" }
+  ],
+  "item": [
+    {
+      "name": "Clientes Service",
+      "item": [
+        {
+          "name": "Crear cliente Jose Lema",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{clientesUrl}}/api/clientes", "host": ["{{clientesUrl}}"], "path": ["api","clientes"] },
+            "body": { "mode": "raw", "raw": "{\n  \"nombre\": \"Jose Lema\",\n  \"genero\": \"Masculino\",\n  \"edad\": 30,\n  \"identificacion\": \"1234567890\",\n  \"direccion\": \"Otavalo sn y principal\",\n  \"telefono\": \"0982547856\",\n  \"contrasena\": \"1234\",\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear cliente Marianela Montalvo",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{clientesUrl}}/api/clientes", "host": ["{{clientesUrl}}"], "path": ["api","clientes"] },
+            "body": { "mode": "raw", "raw": "{\n  \"nombre\": \"Marianela Montalvo\",\n  \"genero\": \"Femenino\",\n  \"edad\": 28,\n  \"identificacion\": \"0987654321\",\n  \"direccion\": \"Amazonas y NNUU\",\n  \"telefono\": \"0975489652\",\n  \"contrasena\": \"5678\",\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear cliente Juan Osorio",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{clientesUrl}}/api/clientes", "host": ["{{clientesUrl}}"], "path": ["api","clientes"] },
+            "body": { "mode": "raw", "raw": "{\n  \"nombre\": \"Juan Osorio\",\n  \"genero\": \"Masculino\",\n  \"edad\": 35,\n  \"identificacion\": \"1122334455\",\n  \"direccion\": \"13 junio y Equinoccial\",\n  \"telefono\": \"0988745876\",\n  \"contrasena\": \"1245\",\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar todos los clientes",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{clientesUrl}}/api/clientes", "host": ["{{clientesUrl}}"], "path": ["api","clientes"] }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener cliente por ID",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{clientesUrl}}/api/clientes/1", "host": ["{{clientesUrl}}"], "path": ["api","clientes","1"] }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar cliente",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{clientesUrl}}/api/clientes/1", "host": ["{{clientesUrl}}"], "path": ["api","clientes","1"] },
+            "body": { "mode": "raw", "raw": "{\n  \"nombre\": \"Jose Lema\",\n  \"genero\": \"Masculino\",\n  \"edad\": 31,\n  \"identificacion\": \"1234567890\",\n  \"direccion\": \"Otavalo sn y principal\",\n  \"telefono\": \"0982547856\",\n  \"contrasena\": \"1234\",\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Desactivar cliente (PATCH estado=false)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{clientesUrl}}/api/clientes/1/estado", "host": ["{{clientesUrl}}"], "path": ["api","clientes","1","estado"] },
+            "body": { "mode": "raw", "raw": "false" }
+          },
+          "response": []
+        },
+        {
+          "name": "Reactivar cliente (PATCH estado=true)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{clientesUrl}}/api/clientes/1/estado", "host": ["{{clientesUrl}}"], "path": ["api","clientes","1","estado"] },
+            "body": { "mode": "raw", "raw": "true" }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar cliente",
+          "request": {
+            "method": "DELETE",
+            "url": { "raw": "{{clientesUrl}}/api/clientes/3", "host": ["{{clientesUrl}}"], "path": ["api","clientes","3"] }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Cuentas Service",
+      "item": [
+        {
+          "name": "Crear cuenta 478758 (Jose Lema - Ahorro $2000)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"478758\",\n  \"tipoCuenta\": \"AHORRO\",\n  \"saldoInicial\": 2000,\n  \"clienteId\": 1,\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear cuenta 225487 (Marianela - Corriente $100)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"225487\",\n  \"tipoCuenta\": \"CORRIENTE\",\n  \"saldoInicial\": 100,\n  \"clienteId\": 2,\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear cuenta 495878 (Juan Osorio - Ahorro $0)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"495878\",\n  \"tipoCuenta\": \"AHORRO\",\n  \"saldoInicial\": 0,\n  \"clienteId\": 3,\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear cuenta 496825 (Marianela - Ahorro $540)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"496825\",\n  \"tipoCuenta\": \"AHORRO\",\n  \"saldoInicial\": 540,\n  \"clienteId\": 2,\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear cuenta 585545 (Jose Lema - Corriente $1000)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"585545\",\n  \"tipoCuenta\": \"CORRIENTE\",\n  \"saldoInicial\": 1000,\n  \"clienteId\": 1,\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar todas las cuentas",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas"] }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener cuenta por ID",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas/1", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas","1"] }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar cuenta",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas/1", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas","1"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"478758\",\n  \"tipoCuenta\": \"AHORRO\",\n  \"saldoInicial\": 2000,\n  \"clienteId\": 1,\n  \"estado\": true\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar cuenta",
+          "request": {
+            "method": "DELETE",
+            "url": { "raw": "{{cuentasUrl}}/api/cuentas/5", "host": ["{{cuentasUrl}}"], "path": ["api","cuentas","5"] }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Movimientos (Caso 4)",
+      "item": [
+        {
+          "name": "Retiro $575 de 478758 (saldo 2000 → 1425)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/movimientos", "host": ["{{cuentasUrl}}"], "path": ["api","movimientos"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"478758\",\n  \"tipoMovimiento\": \"RETIRO\",\n  \"valor\": -575\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Deposito $600 en 225487 (saldo 100 → 700)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/movimientos", "host": ["{{cuentasUrl}}"], "path": ["api","movimientos"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"225487\",\n  \"tipoMovimiento\": \"DEPOSITO\",\n  \"valor\": 600\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Deposito $150 en 495878 (saldo 0 → 150)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/movimientos", "host": ["{{cuentasUrl}}"], "path": ["api","movimientos"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"495878\",\n  \"tipoMovimiento\": \"DEPOSITO\",\n  \"valor\": 150\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Retiro $540 de 496825 (saldo 540 → 0)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/movimientos", "host": ["{{cuentasUrl}}"], "path": ["api","movimientos"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"496825\",\n  \"tipoMovimiento\": \"RETIRO\",\n  \"valor\": -540\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "ERROR - Saldo no disponible (debe retornar 409)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{cuentasUrl}}/api/movimientos", "host": ["{{cuentasUrl}}"], "path": ["api","movimientos"] },
+            "body": { "mode": "raw", "raw": "{\n  \"numeroCuenta\": \"225487\",\n  \"tipoMovimiento\": \"RETIRO\",\n  \"valor\": -9000\n}" }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar movimientos",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{cuentasUrl}}/api/movimientos", "host": ["{{cuentasUrl}}"], "path": ["api","movimientos"] }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Reportes (F4 - Caso 5)",
+      "item": [
+        {
+          "name": "Reporte Marianela Montalvo (2022-02-01 al 2022-02-10)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{cuentasUrl}}/api/reportes?clienteId=2&fechaInicio=2022-02-01&fechaFin=2022-02-10",
+              "host": ["{{cuentasUrl}}"],
+              "path": ["api","reportes"],
+              "query": [
+                { "key": "clienteId",    "value": "2" },
+                { "key": "fechaInicio",  "value": "2022-02-01" },
+                { "key": "fechaFin",     "value": "2022-02-10" }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reporte Jose Lema (año 2022)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{cuentasUrl}}/api/reportes?clienteId=1&fechaInicio=2022-01-01&fechaFin=2022-12-31",
+              "host": ["{{cuentasUrl}}"],
+              "path": ["api","reportes"],
+              "query": [
+                { "key": "clienteId",    "value": "1" },
+                { "key": "fechaInicio",  "value": "2022-01-01" },
+                { "key": "fechaFin",     "value": "2022-12-31" }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ERROR - Cliente no encontrado para reporte (debe retornar 404)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{cuentasUrl}}/api/reportes?clienteId=999&fechaInicio=2022-01-01&fechaFin=2022-12-31",
+              "host": ["{{cuentasUrl}}"],
+              "path": ["api","reportes"],
+              "query": [
+                { "key": "clienteId",    "value": "999" },
+                { "key": "fechaInicio",  "value": "2022-01-01" },
+                { "key": "fechaFin",     "value": "2022-12-31" }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

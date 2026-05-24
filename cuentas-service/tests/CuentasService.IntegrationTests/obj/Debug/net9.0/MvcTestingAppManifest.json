@@ -1,0 +1,6 @@
+{
+  "CuentasService.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api",
+  "CuentasService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Application",
+  "CuentasService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain",
+  "CuentasService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Infrastructure"
+}

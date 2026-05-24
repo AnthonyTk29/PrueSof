@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.domain\\entities\\clientereadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|solutionrelative:src\\cuentasservice.domain\\entities\\clientereadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.domain\\interfaces\\imovimientorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|solutionrelative:src\\cuentasservice.domain\\interfaces\\imovimientorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.domain\\interfaces\\icuentarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|solutionrelative:src\\cuentasservice.domain\\interfaces\\icuentarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.domain\\interfaces\\iclientereadmodelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAD2158-D742-49E6-8D72-21D29539B5D5}|src\\CuentasService.Domain\\CuentasService.Domain.csproj|solutionrelative:src\\cuentasservice.domain\\interfaces\\iclientereadmodelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC420B61-A4D5-4268-9E32-EBEC1CAC7B19}|src\\CuentasService.Application\\CuentasService.Application.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.application\\mappers\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC420B61-A4D5-4268-9E32-EBEC1CAC7B19}|src\\CuentasService.Application\\CuentasService.Application.csproj|solutionrelative:src\\cuentasservice.application\\mappers\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDFD550-00CE-459D-BB47-7C2127D50154}|src\\CuentasService.Api\\CuentasService.Api.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.api\\controllers\\cuentascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDFD550-00CE-459D-BB47-7C2127D50154}|src\\CuentasService.Api\\CuentasService.Api.csproj|solutionrelative:src\\cuentasservice.api\\controllers\\cuentascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDFD550-00CE-459D-BB47-7C2127D50154}|src\\CuentasService.Api\\CuentasService.Api.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.api\\middleware\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDFD550-00CE-459D-BB47-7C2127D50154}|src\\CuentasService.Api\\CuentasService.Api.csproj|solutionrelative:src\\cuentasservice.api\\middleware\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDFD550-00CE-459D-BB47-7C2127D50154}|src\\CuentasService.Api\\CuentasService.Api.csproj|c:\\proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\cuentasservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDFD550-00CE-459D-BB47-7C2127D50154}|src\\CuentasService.Api\\CuentasService.Api.csproj|solutionrelative:src\\cuentasservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IMovimientoRepository.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Interfaces\\IMovimientoRepository.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Domain\\Interfaces\\IMovimientoRepository.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Interfaces\\IMovimientoRepository.cs",
+              "RelativeToolTip": "src\\CuentasService.Domain\\Interfaces\\IMovimientoRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:49:23.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICuentaRepository.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Interfaces\\ICuentaRepository.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Domain\\Interfaces\\ICuentaRepository.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Interfaces\\ICuentaRepository.cs",
+              "RelativeToolTip": "src\\CuentasService.Domain\\Interfaces\\ICuentaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:49:19.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClienteReadModel.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Entities\\ClienteReadModel.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Domain\\Entities\\ClienteReadModel.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Entities\\ClienteReadModel.cs",
+              "RelativeToolTip": "src\\CuentasService.Domain\\Entities\\ClienteReadModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:48:53.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IClienteReadModelRepository.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Interfaces\\IClienteReadModelRepository.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Domain\\Interfaces\\IClienteReadModelRepository.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Domain\\Interfaces\\IClienteReadModelRepository.cs",
+              "RelativeToolTip": "src\\CuentasService.Domain\\Interfaces\\IClienteReadModelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:49:14.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MappingExtensions.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Application\\Mappers\\MappingExtensions.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Application\\Mappers\\MappingExtensions.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Application\\Mappers\\MappingExtensions.cs",
+              "RelativeToolTip": "src\\CuentasService.Application\\Mappers\\MappingExtensions.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAA/wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:48:37.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CuentasController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api\\Controllers\\CuentasController.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Api\\Controllers\\CuentasController.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api\\Controllers\\CuentasController.cs",
+              "RelativeToolTip": "src\\CuentasService.Api\\Controllers\\CuentasController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:46:56.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api\\Middleware\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Api\\Middleware\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api\\Middleware\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "src\\CuentasService.Api\\Middleware\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:46:39.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CuentasService.Api\\Program.cs",
+              "ToolTip": "C:\\Proyectos\\pruebasofka\\banking-microservices\\cuentas-service\\src\\CuentasService.Api\\Program.cs",
+              "RelativeToolTip": "src\\CuentasService.Api\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:46:07.549Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

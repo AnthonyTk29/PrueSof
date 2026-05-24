@@ -1,0 +1,15 @@
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\bin\Debug\net9.0\ClientesService.Application.deps.json
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\bin\Debug\net9.0\ClientesService.Application.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\bin\Debug\net9.0\ClientesService.Application.pdb
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\bin\Debug\net9.0\ClientesService.Domain.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\bin\Debug\net9.0\ClientesService.Domain.pdb
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.csproj.AssemblyReference.cache
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.AssemblyInfoInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.AssemblyInfo.cs
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.csproj.CoreCompileInputs.cache
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\Clientes.0F8992A3.Up2Date
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\refint\ClientesService.Application.dll
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ClientesService.Application.pdb
+C:\Proyectos\pruebasofka\banking-microservices\clientes-service\src\ClientesService.Application\obj\Debug\net9.0\ref\ClientesService.Application.dll

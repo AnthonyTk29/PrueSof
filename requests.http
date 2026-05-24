@@ -1,0 +1,238 @@
+### ==========================================
+### CLIENTES SERVICE  (puerto 8081)
+### ==========================================
+
+### 1. Crear cliente: Jose Lema
+POST http://localhost:8081/api/clientes
+Content-Type: application/json
+
+{
+  "nombre": "Jose Lema",
+  "genero": "Masculino",
+  "edad": 30,
+  "identificacion": "1234567890",
+  "direccion": "Otavalo sn y principal",
+  "telefono": "0982547856",
+  "contrasena": "1234",
+  "estado": true
+}
+
+### 2. Crear cliente: Marianela Montalvo
+POST http://localhost:8081/api/clientes
+Content-Type: application/json
+
+{
+  "nombre": "Marianela Montalvo",
+  "genero": "Femenino",
+  "edad": 28,
+  "identificacion": "0987654321",
+  "direccion": "Amazonas y NNUU",
+  "telefono": "0975489652",
+  "contrasena": "5678",
+  "estado": true
+}
+
+### 3. Crear cliente: Juan Osorio
+POST http://localhost:8081/api/clientes
+Content-Type: application/json
+
+{
+  "nombre": "Juan Osorio",
+  "genero": "Masculino",
+  "edad": 35,
+  "identificacion": "1122334455",
+  "direccion": "13 junio y Equinoccial",
+  "telefono": "0988745876",
+  "contrasena": "1245",
+  "estado": true
+}
+
+### 4. Listar todos los clientes
+GET http://localhost:8081/api/clientes
+
+### 5. Obtener cliente por ID
+GET http://localhost:8081/api/clientes/1
+
+### 6. Actualizar cliente
+PUT http://localhost:8081/api/clientes/1
+Content-Type: application/json
+
+{
+  "nombre": "Jose Lema",
+  "genero": "Masculino",
+  "edad": 31,
+  "identificacion": "1234567890",
+  "direccion": "Otavalo sn y principal",
+  "telefono": "0982547856",
+  "contrasena": "1234",
+  "estado": true
+}
+
+### 7. Desactivar cliente
+PATCH http://localhost:8081/api/clientes/1/estado
+Content-Type: application/json
+
+false
+
+### 8. Reactivar cliente
+PATCH http://localhost:8081/api/clientes/1/estado
+Content-Type: application/json
+
+true
+
+### 9. Eliminar cliente
+DELETE http://localhost:8081/api/clientes/1
+
+### ==========================================
+### CUENTAS SERVICE  (puerto 8082)
+### ==========================================
+
+### --- Caso 2: cuentas iniciales ---
+
+### 10. Crear cuenta 478758 (Jose Lema - Ahorro, saldo $2000)
+POST http://localhost:8082/api/cuentas
+Content-Type: application/json
+
+{
+  "numeroCuenta": "478758",
+  "tipoCuenta": "AHORRO",
+  "saldoInicial": 2000,
+  "clienteId": 1,
+  "estado": true
+}
+
+### 11. Crear cuenta 225487 (Marianela Montalvo - Corriente, saldo $100)
+POST http://localhost:8082/api/cuentas
+Content-Type: application/json
+
+{
+  "numeroCuenta": "225487",
+  "tipoCuenta": "CORRIENTE",
+  "saldoInicial": 100,
+  "clienteId": 2,
+  "estado": true
+}
+
+### 12. Crear cuenta 495878 (Juan Osorio - Ahorro, saldo $0)
+POST http://localhost:8082/api/cuentas
+Content-Type: application/json
+
+{
+  "numeroCuenta": "495878",
+  "tipoCuenta": "AHORRO",
+  "saldoInicial": 0,
+  "clienteId": 3,
+  "estado": true
+}
+
+### 13. Crear cuenta 496825 (Marianela Montalvo - Ahorro, saldo $540)
+POST http://localhost:8082/api/cuentas
+Content-Type: application/json
+
+{
+  "numeroCuenta": "496825",
+  "tipoCuenta": "AHORRO",
+  "saldoInicial": 540,
+  "clienteId": 2,
+  "estado": true
+}
+
+### --- Caso 3: nueva cuenta corriente para Jose Lema ---
+
+### 14. Crear cuenta 585545 (Jose Lema - Corriente, saldo $1000)
+POST http://localhost:8082/api/cuentas
+Content-Type: application/json
+
+{
+  "numeroCuenta": "585545",
+  "tipoCuenta": "CORRIENTE",
+  "saldoInicial": 1000,
+  "clienteId": 1,
+  "estado": true
+}
+
+### 15. Listar todas las cuentas
+GET http://localhost:8082/api/cuentas
+
+### 16. Obtener cuenta por ID
+GET http://localhost:8082/api/cuentas/1
+
+### 17. Actualizar cuenta
+PUT http://localhost:8082/api/cuentas/1
+Content-Type: application/json
+
+{
+  "numeroCuenta": "478758",
+  "tipoCuenta": "AHORRO",
+  "saldoInicial": 2000,
+  "clienteId": 1,
+  "estado": true
+}
+
+### 18. Eliminar cuenta
+DELETE http://localhost:8082/api/cuentas/5
+
+### ==========================================
+### MOVIMIENTOS  (Caso 4)
+### ==========================================
+
+### 19. Retiro $575 de 478758 (Jose Lema, saldo 2000 → 1425)
+POST http://localhost:8082/api/movimientos
+Content-Type: application/json
+
+{
+  "numeroCuenta": "478758",
+  "tipoMovimiento": "RETIRO",
+  "valor": -575
+}
+
+### 20. Deposito $600 en 225487 (Marianela, saldo 100 → 700)
+POST http://localhost:8082/api/movimientos
+Content-Type: application/json
+
+{
+  "numeroCuenta": "225487",
+  "tipoMovimiento": "DEPOSITO",
+  "valor": 600
+}
+
+### 21. Deposito $150 en 495878 (Juan Osorio, saldo 0 → 150)
+POST http://localhost:8082/api/movimientos
+Content-Type: application/json
+
+{
+  "numeroCuenta": "495878",
+  "tipoMovimiento": "DEPOSITO",
+  "valor": 150
+}
+
+### 22. Retiro $540 de 496825 (Marianela, saldo 540 → 0)
+POST http://localhost:8082/api/movimientos
+Content-Type: application/json
+
+{
+  "numeroCuenta": "496825",
+  "tipoMovimiento": "RETIRO",
+  "valor": -540
+}
+
+### 23. Saldo no disponible: Retiro $9000 de 225487 (debe retornar 409)
+POST http://localhost:8082/api/movimientos
+Content-Type: application/json
+
+{
+  "numeroCuenta": "225487",
+  "tipoMovimiento": "RETIRO",
+  "valor": -9000
+}
+
+### ==========================================
+### REPORTES  (Caso 5 - F4)
+### ==========================================
+
+### 24. Reporte Marianela Montalvo (clienteId=2) — 2022-02-01 al 2022-02-10
+### Espera: 225487 movimiento +600 saldo 700 / 496825 movimiento -540 saldo 0
+GET http://localhost:8082/api/reportes?clienteId=2&fechaInicio=2022-02-01&fechaFin=2022-02-10
+
+### 25. Reporte Jose Lema (clienteId=1)
+GET http://localhost:8082/api/reportes?clienteId=1&fechaInicio=2022-01-01&fechaFin=2022-12-31

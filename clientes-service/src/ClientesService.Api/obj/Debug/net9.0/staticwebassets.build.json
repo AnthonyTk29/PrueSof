@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Axo3c7irxexSDqUs18T9s7/zk+Fcl4GRPw1bDyrWlSU=",
+  "Source": "ClientesService.Api",
+  "BasePath": "_content/ClientesService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
